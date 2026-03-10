@@ -1,0 +1,636 @@
+# Translation of Plugins - ShipStation for WooCommerce - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - ShipStation for WooCommerce - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-02-25 13:58:10+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - ShipStation for WooCommerce - Stable (latest release)\n"
+
+#: includes/api/requests/class-wc-shipstation-api-export.php:110
+msgid "Invalid start_date or end_date format."
+msgstr "Недопустимый формат start_date или end_date."
+
+#: includes/data/data-settings.php:113
+msgid "Define the order status you wish to map for ShipStation \"Cancelled\" status. By default this is \"cancelled\"."
+msgstr "Определите статус заказа, который вы хотите привязать к статусу ShipStation «Отменён». По умолчанию это «Отменён»."
+
+#: includes/data/data-settings.php:109
+msgid "Cancelled"
+msgstr "Отменён"
+
+#: includes/data/data-settings.php:104
+msgid "Define the order status you wish to map for ShipStation \"Completed\" status. By default this is \"completed\"."
+msgstr "Определите статус заказа, который вы хотите привязать к статусу ShipStation «Выполнен». По умолчанию это статус «Завершён»."
+
+#: includes/data/data-settings.php:100
+msgid "Completed"
+msgstr "Выполнен"
+
+#: includes/data/data-settings.php:95
+msgid "Define the order status you wish to map for ShipStation \"OnHold\" status. By default this is \"on-hold\"."
+msgstr "Определите статус заказа, который вы хотите привязать к статусу ShipStation «Отложен». По умолчанию это «Приостановлен»."
+
+#: includes/data/data-settings.php:91
+msgid "OnHold"
+msgstr "Отложен"
+
+#: includes/data/data-settings.php:86
+msgid "Define the order status you wish to map for ShipStation \"AwaitingShipment\" status. By default this is \"processing\"."
+msgstr "Определите статус заказа, который вы хотите привязать к статусу ShipStation «Ожидает доставки». По умолчанию это «В обработке»."
+
+#: includes/data/data-settings.php:82
+msgid "Awaiting Shipment"
+msgstr "Ожидает доставки"
+
+#: includes/data/data-settings.php:77
+msgid "Define the order status you wish to map for ShipStation \"AwaitingPayment\" status. By default this is \"pending\"."
+msgstr "Определите статус заказа, который вы хотите привязать к статусу ShipStation «В ожидании платежа». По умолчанию это «На утверждении»."
+
+#: includes/data/data-settings.php:73
+msgid "Awaiting Payment"
+msgstr "В ожидании платежа"
+
+#: includes/data/data-settings.php:68
+msgid "Define how the order status will be mapped."
+msgstr "Укажите, как должен быть привязан статус заказа."
+
+#: includes/data/data-settings.php:66
+msgid "Plugin"
+msgstr "Плагин"
+
+#: includes/data/data-settings.php:62
+msgid "Status Mapping Mode"
+msgstr "Режим привязки статуса"
+
+#: includes/data/data-settings.php:54
+msgid "Current API mode."
+msgstr "Текущий режим API."
+
+#: includes/data/data-settings.php:52
+msgid "API Mode"
+msgstr "Режим API"
+
+#: includes/api/rest/class-orders-controller.php:1516
+msgid "You're using Shipment Tracking < 1.4.0. Please update!"
+msgstr "Ваша версия Shipment Tracking < 1.4.0. Необходимо обновить приложение!"
+
+#: includes/api/rest/class-orders-controller.php:1338
+msgid "Skipped this item because doesnt have description and quantity: "
+msgstr "Позиция пропущена, так как не указаны описание и количество. "
+
+#. translators: %1$d is the order ID, %2$s is the order number.
+#: includes/api/rest/class-orders-controller.php:1323
+msgid "Order ID: %1$d or Order number: %2$s cannot be found."
+msgstr "Идентификатор заказа %1$d или номер заказа %2$s не найден."
+
+#: includes/api/rest/class-orders-controller.php:1317
+msgid "Order not found"
+msgstr "Заказ не найден"
+
+#. translators: %1$s is the order id, %2$d is the notification id.
+#: includes/api/rest/class-orders-controller.php:1297
+msgid "Order ID: %1$d from notification ID: %2$s is not numeric."
+msgstr "Идентификатор заказа %1$d из уведомления с идентификатором %2$s не является числом."
+
+#: includes/api/rest/class-orders-controller.php:1293
+msgid "Order ID is not numeric"
+msgstr "Идентификатор заказа не является числовым значением"
+
+#. translators: %1$s is the notification id.
+#: includes/api/rest/class-orders-controller.php:1284
+msgid "Notification ID: %1$s doesnt have order ID or items."
+msgstr "Идентификатор уведомления: в %1$s отсутствует идентификатор заказа или товарные позиции."
+
+#: includes/api/rest/class-orders-controller.php:1280
+msgid "Empty order ID or items"
+msgstr "Пустой идентификатор заказа или пустые позиции"
+
+#: includes/api/rest/class-orders-controller.php:1272
+msgid "Notification ID is empty for this notification: "
+msgstr "Идентификатор этого уведомления пуст: "
+
+#: includes/api/rest/class-orders-controller.php:1066
+msgid "Tax"
+msgstr "Налог"
+
+#. translators: %1$s is a coupon code.
+#: includes/api/rest/class-orders-controller.php:632
+msgid "Discount from coupon: %1$s"
+msgstr "Скидка по купону: %1$s"
+
+#. translators: 1: order id, 2: WC order status, 3: shipstation order status.
+#: includes/api/rest/class-orders-controller.php:480
+msgid "Order %1$s has an unmapped WooCommerce status (%2$s). Defaulting to ShipStation status \"%3$s\". Please review your status mappings."
+msgstr "Статус WooCommerce заказа %1$s не привязан (%2$s). По умолчанию применяется статус ShipStation «%3$s». Проверьте привязки статусов."
+
+#: includes/api/rest/class-orders-controller.php:393
+msgid "Error retrieving orders."
+msgstr "Ошибка при извлечении заказов."
+
+#: includes/api/rest/class-orders-controller.php:360
+msgid "No order statuses provided in the request. Using default export statuses from the settings."
+msgstr "В запросе не указаны статусы заказов. Использование статусов экспорта по умолчанию из настроек."
+
+#: includes/api/rest/class-orders-controller.php:191
+msgid "Mapping of WooCommerce order statuses to ShipStation statuses. Format: wc_status:ShipStationStatus (e.g., processing:AwaitingShipment). Accepts multiple values."
+msgstr "Привязка статусов заказов WooCommerce к статусам ShipStation. Формат: wc_status:ShipStationStatus (например, processing:AwaitingShipment). Допускается несколько значений."
+
+#: includes/api/rest/class-orders-controller.php:159
+msgid "Return orders modified after this date/time (ISO8601, UTC). Leave empty to ignore."
+msgstr "Заказы на возврат, изменённые после этой даты/времени (ISO8601, UTC). Если ничего не нужно делать, оставьте пустым."
+
+#: includes/api/rest/class-inventory-controller.php:65
+#: includes/api/rest/class-orders-controller.php:180
+msgid "Maximum number of items to return per page (1–500)."
+msgstr "Максимальное количество элементов на страницу (1–500)."
+
+#: includes/api/rest/class-inventory-controller.php:54
+#: includes/api/rest/class-orders-controller.php:169
+msgid "Page number of the results to return."
+msgstr "Количество страниц результатов в выдаче."
+
+#: templates/auth-modal.php:96
+msgid "Generate new REST-API keys"
+msgstr "Сгенерировать новые ключи REST-API"
+
+#: templates/auth-modal.php:85
+msgid "Site URL:"
+msgstr "URL-адрес сайта:"
+
+#: templates/auth-modal.php:72
+msgid "ShipStation Authentication Key:"
+msgstr "Ключ аутентификации ShipStation:"
+
+#: templates/auth-modal.php:68
+msgid "For security, REST API keys are now hidden. To connect a new selling channel in ShipStation, generate new keys. This will invalidate the current ones."
+msgstr "В целях безопасности ключи REST API теперь скрыты. Чтобы подключить новый канал продаж в ShipStation, сгенерируйте новые ключи. После этого текущие ключи утратят силу."
+
+#: templates/auth-modal.php:54
+msgid "Consumer Secret:"
+msgstr "Секретный код клиента:"
+
+#: templates/auth-modal.php:47 templates/auth-modal.php:60
+#: templates/auth-modal.php:78 templates/auth-modal.php:88
+msgid "Copy"
+msgstr "Копировать"
+
+#: templates/auth-modal.php:41
+msgid "Consumer Key:"
+msgstr "Ключ клиента:"
+
+#. translators: 1: Opening <strong> tag, 2: Closing </strong> tag.
+#: templates/auth-modal.php:32
+msgid "For security reasons, REST API keys are only shown once. %1$sPlease copy and store them securely now. Once you refresh this page, they cannot be viewed again.%2$s If needed, you can generate new keys later, which will automatically invalidate the old ones."
+msgstr "В целях безопасности ключи REST API показываются только один раз. %1$sСкопируйте их и сохраните в безопасном месте. После обновления страницы вы больше не сможете их увидеть.%2$s Если потребуется, в дальнейшем вы сможете сгенерировать новые ключи, при этом нынешние утратят силу."
+
+#: templates/auth-modal.php:22
+msgid "Loading..."
+msgstr "Загрузка…"
+
+#: templates/auth-modal.php:15 templates/auth-modal.php:99
+msgid "Close"
+msgstr "Закрыть"
+
+#: templates/auth-modal.php:14
+msgid "ShipStation Connection Details"
+msgstr "Сведения о подключении ShipStation"
+
+#: includes/class-wc-shipstation-integration.php:565
+msgid "After logging in, add WooCommerce as a selling channel in ShipStation. Use your store's Auth Key and REST API credentials to connect. Once connected you're good to go!"
+msgstr "Войдя в систему, добавьте WooCommerce в ShipStation в качестве канала продаж. Используйте для подключения ключ авторизации вашего магазина и учётные данные REST API. Одно подключение — и всё готово!"
+
+#: includes/class-auth-controller.php:280
+msgid "View Authentication Data"
+msgstr "Просмотр данных аутентификации"
+
+#: includes/class-auth-controller.php:227
+#: includes/class-auth-controller.php:245
+msgid "You do not have sufficient permissions."
+msgstr "У вас недостаточно полномочий для этого."
+
+#: includes/class-auth-controller.php:222
+#: includes/class-auth-controller.php:240
+msgid "Security check failed"
+msgstr "Проверка безопасности не пройдена."
+
+#: includes/class-auth-controller.php:133
+msgid "ShipStation Integration"
+msgstr "Интеграция ShipStation"
+
+#: includes/class-auth-controller.php:85
+msgid "Generating new REST API keys will disable your old keys. Connections using them will stop working until you update ShipStation. Continue?"
+msgstr "После генерации новых ключей REST API старые утратят силу. Подключения по ним прекратят работать, пока вы не обновите ShipStation. Продолжить?"
+
+#: includes/class-auth-controller.php:84
+msgid "Error loading authentication data"
+msgstr "Ошибка при загрузке данных аутентификации"
+
+#: includes/class-auth-controller.php:83
+msgid "Hide"
+msgstr "Скрыть"
+
+#: includes/class-auth-controller.php:82 templates/auth-modal.php:44
+#: templates/auth-modal.php:57 templates/auth-modal.php:75
+msgid "Show"
+msgstr "Показать"
+
+#: includes/class-auth-controller.php:81
+msgid "Copied!"
+msgstr "Скопировано."
+
+#. Description of the plugin
+#: woocommerce-shipstation.php
+msgid "Power your entire shipping operation from one platform."
+msgstr "Управляйте всей доставкой с единой платформы."
+
+#: includes/class-wc-shipstation-integration.php:482
+msgid "This feature requires WooCommerce 9.7.0 or higher."
+msgstr "Для работы этой функции требуется WooCommerce 9.7.0 или более поздней версии."
+
+#: includes/data/data-settings.php:130
+msgid "Log all API interactions."
+msgstr "Записывать все взаимодействия API."
+
+#: includes/data/data-settings.php:122
+msgid "Enable gift fields on the checkout page."
+msgstr "Активировать поля подарков на странице оформления заказа."
+
+#: includes/data/data-settings.php:121
+msgid "Allow customer to mark their order as a gift and include a personalized message."
+msgstr "Разрешить клиентам помечать заказ как подарок и добавлять личные сообщения."
+
+#: includes/data/data-settings.php:119
+msgid "Enable Gift options at checkout page"
+msgstr "Активировать опции подарков на странице оформления заказа"
+
+#: includes/data/data-settings.php:118
+msgid "Gift"
+msgstr "Подарок"
+
+#: includes/class-checkout.php:577 includes/class-checkout.php:895
+#: includes/class-checkout.php:900
+msgid "Additional information"
+msgstr "Дополнительная информация"
+
+#: includes/class-checkout.php:515
+msgid "No"
+msgstr "Нет"
+
+#: includes/class-checkout.php:515
+msgid "Yes"
+msgstr "Да"
+
+#. translators: %1$d is the maximum length of the gift message.
+#: includes/class-checkout.php:358
+msgid "Please ensure the gift message does not exceed %d characters."
+msgstr "Длина личного сообщения о подарке не может превышать %d симв."
+
+#: includes/class-checkout.php:223
+msgid "optional"
+msgstr "необязательно"
+
+#. translators: %1$d is the maximum length of the gift message.
+#: includes/class-checkout.php:151
+msgid "Gift message, optional. Use this field to enter your gift message. Approximately %1$d characters."
+msgstr "Сообщение (необязательно). Введите в это поле сообщение о подарке. Приблизительно %1$d симв."
+
+#: includes/class-checkout.php:147
+msgid "Message for the gift."
+msgstr "Сообщение о подарке."
+
+#. translators: %1$d is the maximum length of the gift message.
+#: includes/class-checkout.php:145
+msgid "Use the space above to enter your gift message. Approx., %1$d characters."
+msgstr "В промежутке выше вы можете ввести сообщение о подарке. Приблизительно %1$d симв."
+
+#: includes/class-checkout.php:143
+msgid "Add gift message"
+msgstr "Добавить сообщение о подарке"
+
+#: includes/class-checkout.php:142
+msgid "Gift message"
+msgstr "Сообщение о подарке"
+
+#. translators: Aria-label for the gift message checkbox.
+#: includes/class-checkout.php:135
+msgid "Mark order as a gift. When enabled order will include an optional personal message on the packing slip."
+msgstr "Отметить заказ как подарок. Если включено, то по желанию заказчика на накладной может быть размещено личное сообщение получателю заказа."
+
+#: includes/class-checkout.php:129
+msgid "Gift orders include an optional personal message on the packing slip."
+msgstr "Подарочные заказы могут включать по желанию заказчика личное сообщение получателю на накладной."
+
+#: includes/class-checkout.php:128
+msgid "Mark order as a gift"
+msgstr "Отметить заказ как подарок"
+
+#: includes/class-checkout.php:127
+msgid "Send as gift"
+msgstr "Отправить как подарок"
+
+#: includes/api/rest/class-inventory-controller.php:402
+msgid "No inventory changes made."
+msgstr "Товарный запас без изменений."
+
+#: includes/api/rest/class-inventory-controller.php:397
+msgid "Inventory updated with some errors."
+msgstr "Товарный запас обновлён с ошибками."
+
+#: includes/api/rest/class-inventory-controller.php:392
+msgid "No inventory updated due to errors."
+msgstr "Товарный запас не обновлён из-за ошибок."
+
+#: includes/api/rest/class-inventory-controller.php:388
+msgid "Inventory updated successfully."
+msgstr "Товарный запас успешно обновлён."
+
+#: includes/api/rest/class-inventory-controller.php:369
+msgid "Product not found"
+msgstr "Товар не найден"
+
+#: includes/api/rest/class-inventory-controller.php:355
+msgid "Stock quantity is not set or not numeric"
+msgstr "Количество товаров в наличии не задано или не является числом"
+
+#: includes/api/rest/class-inventory-controller.php:347
+msgid "Product ID is not numeric"
+msgstr "Идентификатор товара не является числом"
+
+#: includes/api/rest/class-inventory-controller.php:339
+msgid "Invalid item"
+msgstr "Недействительный элемент"
+
+#: includes/api/rest/class-inventory-controller.php:285
+msgid "Error retrieving products."
+msgstr "Ошибка при получении товаров."
+
+#: includes/api/rest/class-inventory-controller.php:224
+msgid "Product not found."
+msgstr "Товар не найден."
+
+#: includes/api/rest/class-inventory-controller.php:111
+msgid "SKU of the product to retrieve stock data for."
+msgstr "Артикул товара для получения данных о запасах."
+
+#: includes/api/rest/class-inventory-controller.php:89
+msgid "ID of the product to retrieve stock data for."
+msgstr "Идентификатор товара для получения данных о запасах."
+
+#. Plugin Name of the plugin
+#: woocommerce-shipstation.php
+msgid "ShipStation for WooCommerce"
+msgstr "ShipStation для WooCommerce"
+
+#. translators: %1$s is order number, %2$d is order id
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:158
+msgid "Order number: %1$s or Order ID: %2$d can not be found."
+msgstr "Номер заказа (%1$s) или идентификатор заказа (%2$d) не найден."
+
+#. translators: %s is an error message.
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:137
+msgid "Cannot parse XML : %s"
+msgstr "Не удается обработать XML: %s"
+
+#: includes/class-main.php:171
+msgid "Docs"
+msgstr "Документация"
+
+#: includes/class-main.php:170
+msgid "Support"
+msgstr "Поддержка"
+
+#: includes/class-main.php:169
+msgid "Settings"
+msgstr "Настройки"
+
+#. translators: %s WC download URL link.
+#: includes/class-main.php:66
+msgid "Shipstation requires WooCommerce to be installed and active. You can download %s here."
+msgstr "Для использования расширения Shipstation требуется установить и активировать WooCommerce. Загрузить его можно здесь: %s."
+
+#: includes/data/data-settings.php:129
+msgid "Note: this may log personal information. We recommend using this for debugging purposes only and deleting the logs when finished."
+msgstr "Примечание: при этом в журнал может быть внесена конфиденциальная информация. Рекомендуется использовать эту функцию только в целях отладки и по её завершении удалять файлы журналов."
+
+#: includes/data/data-settings.php:127
+msgid "Enable Logging"
+msgstr "Включить функцию регистрации данных в журнале"
+
+#: includes/data/data-settings.php:126
+msgid "Logging"
+msgstr "Регистрация данных в журнале"
+
+#: includes/data/data-settings.php:47
+msgid "Define the order status you wish to update to once an order has been shipping via ShipStation. By default this is \"Completed\"."
+msgstr "Определите статус заказа, который вы желаете обновить после его доставки посредством ShipStation. По умолчанию это статус «Завершён»."
+
+#: includes/data/data-settings.php:44
+msgid "Shipped Order Status&hellip;"
+msgstr "Статус доставленного заказа..."
+
+#: includes/data/data-settings.php:40
+msgid "Select Order Statuses"
+msgstr "Выберите статусы заказа"
+
+#: includes/data/data-settings.php:37
+msgid "Define the order statuses you wish to export to ShipStation."
+msgstr "Определите статусы заказов, которые желаете экспортировать в ShipStation."
+
+#: includes/data/data-settings.php:32
+msgid "Export Order Statuses&hellip;"
+msgstr "Экспортировать статусы заказа..."
+
+#: includes/data/data-settings.php:24
+msgid "This is the <code>Auth Key</code> you set in ShipStation and allows ShipStation to communicate with your store."
+msgstr "Это заданный вами в ShipStation <code>ключ авторизации</code>, обеспечивающий связь ShipStation с вашим магазином."
+
+#: includes/data/data-settings.php:20
+msgid "Authentication Key"
+msgstr "Ключ авторизации"
+
+#: includes/class-wc-shipstation-privacy.php:172
+msgid "ShipStation Order Data Erased."
+msgstr "Данные заказа ShipStation удалены."
+
+#: includes/class-wc-shipstation-privacy.php:94
+msgid "ShipStation date shipped"
+msgstr "Дата доставки ShipStation"
+
+#: includes/class-wc-shipstation-privacy.php:90
+msgid "ShipStation tracking number"
+msgstr "Номер отслеживания ShipStation"
+
+#: includes/class-wc-shipstation-privacy.php:86
+msgid "ShipStation tracking provider"
+msgstr "Поставщик услуг отслеживания ShipStation"
+
+#: includes/class-wc-shipstation-privacy.php:82
+msgid "Orders"
+msgstr "Заказы"
+
+#. translators: 1: URL to documentation
+#: includes/class-wc-shipstation-privacy.php:59
+msgid "By using this extension, you may be storing personal data or sharing data with an external service. <a href=\"%s\" target=\"_blank\">Learn more about how this works, including what you may want to include in your privacy policy.</a>"
+msgstr "С помощью этого расширения можно хранить персональные данные или обмениваться ими со сторонней службой. <a href=\"%s\" target=\"_blank\">Подробнее о работе расширения, включая информацию, которую вы желаете внести в политику конфиденциальности.</a>"
+
+#: includes/class-wc-shipstation-privacy.php:26
+msgid "WooCommerce ShipStation Data"
+msgstr "Данные WooCommerce ShipStation"
+
+#: includes/class-wc-shipstation-privacy.php:24
+msgid "WooCommerce ShipStation Order Data"
+msgstr "Данные о заказе WooCommerce ShipStation"
+
+#. translators: %1$s: ShipStation plugin settings URL, %2$s: ShipStation
+#. documentation URL
+#: includes/class-wc-shipstation-integration.php:582
+msgid "You can find other settings for this extension <a href=\"%1$s\">here</a> and view the documentation <a href=\"%2$s\">here</a>."
+msgstr "Дополнительные настройки по данному расширению можно найти <a href=\"%1$s\">здесь</a>, а с документацией ознакомиться <a href=\"%2$s\">здесь</a>."
+
+#. translators: %s: ShipStation URL
+#: includes/class-wc-shipstation-integration.php:550
+msgid "To begin printing shipping labels with ShipStation head over to <a class=\"shipstation-external-link\" href=\"%s\" target=\"_blank\">ShipStation.com</a> and log in or create a new account."
+msgstr "Чтобы начать печать этикеток отгрузки с помощью ShipStation, перейдите по ссылке <a class=\"shipstation-external-link\" href=\"%s\" target=\"_blank\">ShipStation.com</a>, войдите в систему и создайте новую учетную запись."
+
+#: includes/class-wc-shipstation-integration.php:540
+msgid "ShipStation logo"
+msgstr "Логотип ShipStation"
+
+#: includes/class-wc-shipstation-integration.php:524
+msgid "Cheatin&#8217; huh?"
+msgstr "Жульничаем, а?"
+
+#: includes/class-wc-shipstation-integration.php:519
+msgid "Action failed. Please refresh the page and retry."
+msgstr "Сбой при выполнении действия. Обновите страницу и попробуйте снова."
+
+#: includes/class-wc-shipstation-integration.php:151
+msgid "ShipStation allows you to retrieve &amp; manage orders, then print labels &amp; packing slips with ease."
+msgstr "ShipStation позволяет получать заказы и управлять ими, затем быстро и удобно печатать этикетки и упаковочные листы."
+
+#: includes/class-wc-shipstation-integration.php:150
+#: includes/class-wc-shipstation-privacy.php:22
+msgid "ShipStation"
+msgstr "ShipStation"
+
+#. translators: 1: query string
+#: includes/class-wc-shipstation-api.php:96
+msgid "Input params: %s"
+msgstr "Параметры ввода: %s"
+
+#: includes/class-wc-shipstation-api.php:83
+#: includes/class-wc-shipstation-api.php:100
+msgid "Invalid request"
+msgstr "Неправильный запрос"
+
+#: includes/class-wc-shipstation-api.php:75
+msgid "Invalid authentication key"
+msgstr "Неверный ключ авторизации"
+
+#: includes/class-wc-shipstation-api.php:71
+msgid "Authentication key is required!"
+msgstr "Требуется проверка подлинности"
+
+#. translators: 1) order ID 2) shipment status
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:347
+#: includes/api/rest/class-orders-controller.php:1605
+msgid "Updated order %1$s to status %2$s"
+msgstr "Заказ %1$s обновлён до статуса %2$s"
+
+#. translators: 1: order id
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:245
+#: includes/api/rest/class-orders-controller.php:1502
+msgid "No items found - shipping entire order %d."
+msgstr "Элементы не найдены — отгрузка всего заказа %d."
+
+#. translators: 1) carrier's name 2) shipped date, 3) tracking number
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:238
+#: includes/api/rest/class-orders-controller.php:1495
+msgid "Items shipped via %1$s on %2$s with tracking number %3$s (Shipstation)."
+msgstr "Товар, отгруженный с помощью %1$s числа %2$s с номером отслеживания %3$s (Shipstation)."
+
+#. translators: 1) number of shipped items 2) total shipped items 3) order ID
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:222
+#: includes/api/rest/class-orders-controller.php:1480
+msgid "Shipped %1$d out of %2$d items in order %3$s"
+msgstr "Отгружено %1$d единиц товара из указанных в заказе %3$s %2$d единиц "
+
+#. translators: 1) shipped items 2) carrier's name 3) shipped date, 4) tracking
+#. number
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:206
+#: includes/api/rest/class-orders-controller.php:1464
+msgid "%1$s shipped via %2$s on %3$s with tracking number %4$s."
+msgstr "%1$s отгруженный с помощью  %2$s с номером %4$sотслеживания %3$s ."
+
+#. translators: 1: item name
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:188
+#: includes/api/rest/class-orders-controller.php:1448
+msgid "Item %s is not shippable product. Skipping."
+msgstr "Товар %s отгрузке не подлежит. Переход к следующему шагу."
+
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:175
+#: includes/api/rest/class-orders-controller.php:1363
+msgid "ShipNotify Item: "
+msgstr "Товар с услугами ShipNotify: "
+
+#. translators: 1: order id
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:166
+msgid "Invalid order ID: %s"
+msgstr "Неверный ID заказа:%s"
+
+#. translators: 1: order id
+#: includes/api/requests/class-wc-shipstation-api-export.php:170
+#: includes/api/rest/class-orders-controller.php:443
+msgid "Order %s can not be found."
+msgstr "Не удалось найти заказ № %s."
+
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:131
+msgid "ShipNotify XML: "
+msgstr "XML ShipNotify: "
+
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:124
+msgid "Missing SimpleXML extension for parsing ShipStation XML."
+msgstr "Отсутствует расширение SimpleXML для обработки XML ShipStation"
+
+#: includes/api/requests/class-wc-shipstation-api-shipnotify.php:104
+msgid "Missing ShipNotify XML input."
+msgstr "Отсутствует ввод XML ShipNotify."
+
+#. translators: 1: field name
+#: includes/api/requests/class-wc-shipstation-api-request.php:50
+msgid "Missing required param: %s"
+msgstr "Отсутствует необходимый параметр: %s"
+
+#. translators: 1: total count
+#: includes/api/requests/class-wc-shipstation-api-export.php:521
+msgid "Exported %s orders"
+msgstr "Экспортировано %s заказов"
+
+#: includes/api/requests/class-wc-shipstation-api-export.php:509
+#: includes/api/rest/class-orders-controller.php:451
+msgid "Order has been exported to Shipstation"
+msgstr "Заказ экспортирован в ShipStation."
+
+#: includes/api/requests/class-wc-shipstation-api-export.php:480
+msgid "Total Discount"
+msgstr "Итого скидка"
+
+#. Author URI of the plugin
+#: woocommerce-shipstation.php
+msgid "https://woocommerce.com/"
+msgstr "https://woocommerce.com/"
+
+#. Author of the plugin
+#: woocommerce-shipstation.php
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#. Plugin URI of the plugin
+#: woocommerce-shipstation.php
+msgid "https://woocommerce.com/products/shipstation-integration/"
+msgstr "https://woocommerce.com/products/shipstation-integration/"
